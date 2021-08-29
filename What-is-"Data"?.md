@@ -12,7 +12,7 @@ For our purposes, we'll be mostly working with definition number 2. This is what
 
 #### Raw Data
 
-Every business has systems and software that keeps a record of all the stuff that's happening on a day-to-day basis. When a company is sufficiently large, they usually want to get that info out of their systems so it can be _processed_ ([glossary](https://github.com/beginally/data-analyst/wiki/Glossary)
+Every business has systems and software that keeps a record of all the stuff that's happening on a day-to-day basis. When a company is sufficiently large, they usually want to get that info out of their systems so it can be [processed](https://github.com/beginally/data-analyst/wiki/Glossary#data-wrangling)
 
 
 #### Clean Data

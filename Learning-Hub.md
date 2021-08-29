@@ -1,5 +1,5 @@
 ## About
-The Learning Hub will serve as our reference section. While our sessions are specifically designed to be pragmatic and tactical, it's often useful to have additional context about what we are doing and why. This will aid in developing an Analyst's intuition alongside learning the tools of the trade.
+The Learning Hub will serve as our reference section. While our sessions are specifically designed to be pragmatic and tactical, it's often useful to have additional context about what we are doing and why. This will aid in developing an Analyst's [intuition](https://github.com/beginally/data-analyst/wiki/Glossary#analyst-intuition) alongside learning the tools of the trade.
 
 ## Table of Contents
 

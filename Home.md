@@ -1,1 +1,1 @@
-Welcome to the data-analyst wiki!
+Use the sidebar menu to navigate ---------------------------------->

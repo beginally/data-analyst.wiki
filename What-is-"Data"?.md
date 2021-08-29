@@ -3,7 +3,7 @@ Before talking about how to be an Analyst, it makes sense to start from the top 
 According to Webster:
 > **_Definition of data_**
 > 1. factual information (such as measurements or statistics) used as a basis for reasoning, discussion, or calculation
-> **2. information in digital form that can be transmitted or processed**
+> 2. **information in digital form that can be transmitted or processed**
 > 3. information output by a sensing device or organ that includes both useful and irrelevant or redundant information and must be processed to be meaningful
 
 [source](https://www.merriam-webster.com/dictionary/data)

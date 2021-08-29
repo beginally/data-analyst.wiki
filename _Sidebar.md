@@ -1,3 +1,3 @@
-## DATP Learning Hub
+## Learning Hub
 - Background
   - What is "Data"?
